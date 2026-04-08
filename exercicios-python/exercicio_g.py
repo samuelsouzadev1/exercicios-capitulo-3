@@ -1,0 +1,21 @@
+
+A = int(input("Digite o valor de A: "))
+B = int(input("Digite o valor de B: "))
+C = int(input("Digite o valor de C: "))
+D = int(input("Digite o valor de D: "))
+
+print("Somas:")
+print(A + B)
+print(A + C)
+print(A + D)
+print(B + C)
+print(B + D)
+print(C + D)
+
+print("Multiplicações:")
+print(A * B)
+print(A * C)
+print(A * D)
+print(B * C)
+print(B * D)
+print(C * D)
